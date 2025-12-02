@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mecabort en ecuaciones de segundo grado</title>
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="logo.png">
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, Helvetica, sans-serif;
+            background: #f0f2f5;
+            color: #222;
+        }
+
+        /* Encabezado con logo a la izquierda y propósito a la derecha */
+        header {
+            background: #283593;
+            color: white;
+            padding: 20px;
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+
+        header img {
+            width: 80px;
+            height: auto;
+        }
+
+        .header-text {
+            max-width: 80%;
+        }
+
+        .header-text h1 {
+            margin: 0;
+            font-size: 30px;
+            letter-spacing: 1px;
+        }
+
+        .header-text p {
+            margin: 5px 0 0 0;
+            font-size: 14px;
+            line-height: 1.4;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: auto;
+            padding: 20px;
+        }
+
+        .card {
+            background: white;
+            padding: 20px;
+            margin: 18px 0;
+            border-radius: 10px;
+            box-shadow: 0 3px 8px rgba(0,0,0,0.15);
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 6px 12px rgba(0,0,0,0.2);
+        }
+
+        .card h2 {
+            color: #283593;
+            margin-top: 0;
+        }
+
+        footer {
+            text-align: center;
+            padding: 15px;
+            color: #555;
+            margin-top: 30px;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Encabezado con logo y propósito -->
+    <header>
+        <img src="logo.png" alt="Logo de Mecabort">
+        <div class="header-text">
+            <h1>Mecabort</h1>
+            <p>
+                MECABORT: Es un equipo que informa/toma problemas escolares y da soluciones, ejemplificando: Ecuaciones de segundo grado.
+            </p>
+        </div>
+    </header>
+
+    <div class="container">
+
+        <!-- INFORMACIÓN COMPLETA DE LAS ECUACIONES DE SEGUNDO GRADO -->
+
+        <div class="card">
+            <h2>Creadores de las ecuaciones de segundo grado</h2>
+            <p>Fueron desarrolladas a lo largo del tiempo por diferentes civilizaciones:</p>
+            <ul>
+                <li><strong>Babilonios</strong> (2000–1600 a.C.): resolvían problemas cuadráticos usando métodos geométricos.</li>
+                <li><strong>Griegos</strong> (siglo III a.C.): matemáticos como Euclides trabajaron con métodos geométricos.</li>
+                <li><strong>Hindúes</strong> (siglos V–XII): Brahmagupta y Bhaskara II usaron fórmulas casi idénticas a la actual.</li>
+                <li><strong>Árabes</strong> (siglo IX): Al-Juarismi explicó de forma clara cómo resolver ecuaciones cuadráticas.</li>
+            </ul>
+        </div>
+
+        <div class="card">
+            <h2>¿Qué son las ecuaciones de segundo grado?</h2>
+            <p>
+                Una ecuación de segundo grado es una ecuación donde aparece la variable elevada al cuadrado.
+                Su forma general es:
+            </p>
+            <p style="text-align:center; font-size:20px;"><strong>ax² + bx + c = 0</strong></p>
+            <p>
+                Se llaman “de segundo grado” porque el número más grande al que se eleva la variable es el 2.
+            </p>
+        </div>
+
+        <div class="card">
+            <h2>Cómo se resuelven</h2>
+            <p>
+                La forma más usada para resolver una ecuación de segundo grado es la <strong>fórmula general</strong>:
+            </p>
+            <p style="text-align:center; font-size:20px;">
+                <strong>x = (-b ± √(b² - 4ac)) / (2a)</strong>
+            </p>
+
+            <h3>Ejemplo completo</h3>
+
+            <p><strong>Ecuación:</strong> 2x² – 3x – 5 = 0</p>
+
+            <p><strong>Paso 1. Identificar los valores:</strong><br>
+                a = 2, b = –3, c = –5
+            </p>
+
+            <p><strong>Paso 2. Sustituir en la fórmula:</strong><br>
+                x = ( -(-3) ± √((-3)² − 4·2·(–5)) ) / (2·2)
+            </p>
+
+            <p><strong>Paso 3. Calcular la raíz:</strong><br>
+                (-3)² = 9<br>
+                –4 · 2 · (–5) = 40<br>
+                √(9 + 40) = √49 = 7
+            </p>
+
+            <p><strong>Paso 4. Separar soluciones:</strong><br>
+                x₁ = (3 + 7) / 4 = 2.5<br>
+                x₂ = (3 – 7) / 4 = –1
+            </p>
+
+            <p><strong>Soluciones:</strong> 2.5  y  –1</p>
+        </div>
+
+    </div>
+
+    <footer>
+        © 2025 Mecabort 
+    </footer>
+
+</body>
+</html>
